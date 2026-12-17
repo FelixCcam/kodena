@@ -2,13 +2,17 @@ IMPORTANTE: antes de abrir la página, descomprime el ZIP
 (clic derecho > "Extraer todo"). Si abres index.html desde dentro
 del ZIP, el navegador no encuentra la carpeta img/.
 
+La sección "Nosotros" (equipo) está comentada dentro de index.html.
+Busca "SECCIÓN NOSOTROS" para encontrarla; para mostrarla de nuevo,
+borra las líneas de apertura <!-- y cierre --> que la rodean.
+
 # Kodena — sitio web
 
 Archivos:
 - index.html — la página completa (estructura, diseño, animaciones y código en un solo archivo)
 - img/ — coloca aquí los logos y fotos (si un archivo falta, se ve el recuadro con su nombre)
 
-Nombres de imagen esperados:
+Nombres de imagen esperados (las fotos del equipo quedan para cuando se reactive la sección Nosotros):
 - img/logo-mutualser.png  (Logo Mutual SER EPS)
 - img/logo-gobernacion-bolivar.png  (Logo Gobernación de Bolívar)
 - img/logo-servimeda.png  (Logo Servimeda)
