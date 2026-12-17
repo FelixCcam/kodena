@@ -1,0 +1,23 @@
+IMPORTANTE: antes de abrir la página, descomprime el ZIP
+(clic derecho > "Extraer todo"). Si abres index.html desde dentro
+del ZIP, el navegador no encuentra la carpeta img/.
+
+# Kodena — sitio web
+
+Archivos:
+- index.html — la página completa (estructura, diseño, animaciones y código en un solo archivo)
+- img/ — coloca aquí los logos y fotos (si un archivo falta, se ve el recuadro con su nombre)
+
+Nombres de imagen esperados:
+- img/logo-mutualser.png  (Logo Mutual SER EPS)
+- img/logo-gobernacion-bolivar.png  (Logo Gobernación de Bolívar)
+- img/logo-servimeda.png  (Logo Servimeda)
+- img/logo-alcaldia-cartagena.png  (Logo Alcaldía de Cartagena)
+- img/felix-caceres.jpg  (Foto de Félix)
+- img/edgar-mendez.jpg  (Foto de Edgar)
+- img/reyna-hernandez.jpg  (Foto de Reyna)
+- img/sauris-zarate.jpg  (Foto de Sauris)
+
+Para publicarlo, sube la carpeta completa al hosting (por ejemplo, a public_html).
+No necesita instalar nada: es HTML, CSS y JavaScript puro.
+Las fuentes Sora y Plus Jakarta Sans se cargan desde Google Fonts.
